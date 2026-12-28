@@ -40,10 +40,12 @@ The main objective is to identify different customer groups, understand their pu
 
 ## Dataset
 
-**Online Retail Dataset**
+The project uses the Online Retail dataset from the UCI Machine Learning Repository.
 
-The dataset contains e-commerce transaction information, including customer IDs, invoice dates, quantities and unit prices.
+- **Dataset Source:** [Download Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
+- The dataset contains customer IDs, invoice dates, quantities, unit prices and transaction details.
 
+Note: The dataset is not included in this repository due to its large file size. Please download it from the original source.
 ## Visualizations
 
 ### 1. RFM Distribution
