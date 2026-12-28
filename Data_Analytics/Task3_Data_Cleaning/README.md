@@ -1,4 +1,4 @@
-readme_content = """
+
 # Data Cleaning – Netflix Dataset
 
 ## Project Overview
