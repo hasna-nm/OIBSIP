@@ -27,19 +27,21 @@ This project focuses on Exploratory Data Analysis (EDA) of a retail sales datase
 
 ### 1. Monthly Sales Analysis
 
-![Monthly Sales](images/monthly_sales.png)
+<img width="1103" height="500" alt="monthly_sales png" src="https://github.com/user-attachments/assets/53f93206-4df3-4654-b4d6-6d507f55cceb" />
 
 ### 2. Gender-wise Sales Distribution
 
-![Gender Distribution](images/gender_distribution.png)
+<img width="450" height="443" alt="gender_distribution png" src="https://github.com/user-attachments/assets/ec98903c-da64-4b06-a6c3-743953e052f6" />
+
 
 ### 3. Customer Age Group Analysis
 
-![Sales by Age Group](images/sales_by_age_group.png)
+<img width="917" height="551" alt="sales_by_age_group png" src="https://github.com/user-attachments/assets/edb2abb9-d562-49b1-ae88-8c7f1597af90" />
+
 
 ### 4. Correlation Analysis
 
-![Correlation Heatmap](images/correlation_heatmap.png)
+<img width="657" height="566" alt="correlation_heatmap png" src="https://github.com/user-attachments/assets/1f89869d-39ac-4cda-824e-4b76564d2d87" />
 
 ## Conclusion
 
